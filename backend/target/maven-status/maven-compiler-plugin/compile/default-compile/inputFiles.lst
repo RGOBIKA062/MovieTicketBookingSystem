@@ -1,0 +1,10 @@
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\service\TicketService.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\util\GlobalExceptionHandler.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\util\SeatUnavailableException.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\dao\MovieDAO.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\bean\TicketBean.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\config\CorsConfig.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\dao\TicketRepository.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\service\TicketRestController.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\MovieBookingApplication.java
+C:\Movie Booking System(Java)\backend\src\main\java\com\wipro\movie\service\TicketController.java
